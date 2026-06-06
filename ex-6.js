@@ -1,6 +1,6 @@
 //Start coding here
-const fruits = ["apple", "banana", "orange"];
+const Fruits = ["apple", "banana", "orange"];
 
-console.log("First Fruit: " + fruits[1]);
-console.log("Second Fruit: " + fruit[2]);
-console.log("Third Fruit: " + fruits[3]);
+console.log("First Fruit: " + Fruits[0]);
+console.log("Second Fruit: " + Fruits[1]);
+console.log("Third Fruit: " + Fruits[2]);
